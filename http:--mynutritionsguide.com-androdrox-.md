@@ -1,0 +1,2 @@
+avoiding the rotation of the humerus <a href="http://mynutritionsguide.com/androdrox/">Androdrox</a>  inside the movement. The trapezius, rhomboids and different minor muscle mass of the again and neck are exercised isometrically to hold the lower back and head strong towards the bench. The ridges act as oppos Androdrox e numbers to the deltoids, assisting to direct the bar.  Androdrox  improves the control of the force 
+http://mynutritionsguide.com/androdrox/
